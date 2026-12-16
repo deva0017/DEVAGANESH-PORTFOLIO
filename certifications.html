@@ -1,28 +1,148 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Certifications | Deva Ganesh</title>
+  <title>Certifications | Deva Ganesh V.R.</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
+
   <script src="js/script.js" defer></script>
+
+  <style>
+
+    /* CERTIFICATION PAGE */
+
+    .certification-intro {
+      text-align: center;
+      max-width: 750px;
+      margin: auto;
+    }
+
+    .certification-intro h2 {
+      font-size: 30px;
+      color: #F8FAFC;
+    }
+
+    .certification-intro p {
+      color: #CBD5E1;
+      line-height: 1.8;
+    }
+
+    .certificate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      max-width: 1100px;
+      margin: 40px auto;
+    }
+
+    .certificate-card {
+      background: #111827;
+      border: 1px solid #263449;
+      border-radius: 14px;
+      padding: 22px;
+      transition: 0.3s ease;
+    }
+
+    .certificate-card:hover {
+      transform: translateY(-5px);
+      border-color: #2563EB;
+      box-shadow: 0 12px 30px rgba(37, 99, 235, 0.12);
+    }
+
+    .certificate-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 8px;
+      margin-bottom: 18px;
+    }
+
+    .certificate-card h3 {
+      color: #60A5FA;
+      font-size: 17px;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .certificate-card p {
+      color: #CBD5E1;
+      font-size: 13px;
+      line-height: 1.8;
+      min-height: 75px;
+    }
+
+    .certificate-button {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 11px 20px;
+      background: #2563EB;
+      color: #FFFFFF;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: 0.3s ease;
+    }
+
+    .certificate-button:hover {
+      background: #1D4ED8;
+      transform: translateY(-2px);
+    }
+
+    .certificate-number {
+      color: #94A3B8;
+      font-size: 12px;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 700px) {
+
+      .certificate-grid {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+      }
+
+      .certification-intro h2 {
+        font-size: 24px;
+      }
+
+      .certificate-card img {
+        height: 200px;
+      }
+
+    }
+
+  </style>
+
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
+
   <nav class="navbar">
-    <a href="index.html" class="logo">Deva Ganesh<span>.</span></a>
+
+    <a href="index.html" class="logo">
+      Deva Ganesh<span>.</span>
+    </a>
 
     <button class="menu-toggle" onclick="toggleMenu()">☰</button>
 
     <div class="nav-links" id="navLinks">
+
       <a href="index.html">Home</a>
       <a href="education.html">Education</a>
       <a href="skills.html">Skills</a>
@@ -31,38 +151,200 @@
       <a href="certifications.html">Certifications</a>
       <a href="achievements.html">Achievements</a>
       <a href="contact.html">Contact</a>
+
     </div>
+
   </nav>
+
 </header>
+
 
 <main>
 
-  <section class="section">
-    <h2>Certifications & Courses</h2>
+  <!-- PAGE INTRODUCTION -->
+
+  <section class="section certification-intro">
+
+    <h2>Certifications & Workshops</h2>
 
     <p>
-      Professional learning and technical courses that support
-      my knowledge in biomedical engineering and healthcare technology.
+      My professional certifications, conference participation,
+      technical workshops and learning achievements that
+      contribute to my Biomedical Engineering journey.
     </p>
+
   </section>
+
+
+  <!-- CERTIFICATE COLLECTION -->
 
   <section class="section">
 
-    <div class="card-container">
+    <div class="certificate-grid">
 
-      <div class="card">
+
+      <!-- CERTIFICATE 1 -->
+
+      <div class="certificate-card">
+
+        <p class="certificate-number">CERTIFICATE 01</p>
+
+        <img
+          src="images/certificate-drugs.webp"
+          alt="Say Yes to Life No to Drugs certificate">
+
+        <h3>Say Yes to Life, No to Drugs</h3>
+
+        <p>
+          Narcotics Control Bureau.
+          Participated in the pledge against drug abuse
+          and committed to promoting a healthy lifestyle.
+          September 27, 2024.
+        </p>
+
+        <a
+          href="images/certificate-drugs.webp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="certificate-button">
+          View Certificate
+        </a>
+
+      </div>
+
+
+      <!-- CERTIFICATE 2 -->
+
+      <div class="certificate-card">
+
+        <p class="certificate-number">CERTIFICATE 02</p>
+
+        <img
+          src="images/certificate-youth-festival.webp"
+          alt="Youth United Festival 2025 certificate">
+
+        <h3>Youth United Festival 2025</h3>
+
+        <p>
+          Certificate of Appreciation in recognition
+          of my contribution as a volunteer at the
+          Youth United Festival 2025.
+        </p>
+
+        <a
+          href="images/certificate-youth-festival.webp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="certificate-button">
+          View Certificate
+        </a>
+
+      </div>
+
+
+      <!-- CERTIFICATE 3 -->
+
+      <div class="certificate-card">
+
+        <p class="certificate-number">CERTIFICATE 03</p>
+
+        <img
+          src="images/certificate-research-workshop.webp"
+          alt="Research publication workshop certificate">
+
+        <h3>Research Publication Workshop</h3>
+
+        <p>
+          Participated in the session
+          "Write it Right and Easy: Mastering the Art
+          of Research Publication" at SRM Institute
+          of Science and Technology on March 25, 2025.
+        </p>
+
+        <a
+          href="images/certificate-research-workshop.webp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="certificate-button">
+          View Certificate
+        </a>
+
+      </div>
+
+
+      <!-- CERTIFICATE 4 -->
+
+      <div class="certificate-card">
+
+        <p class="certificate-number">CERTIFICATE 04</p>
+
+        <div style="height:230px; display:flex; align-items:center; justify-content:center; background:#FFFFFF; border-radius:8px; margin-bottom:18px;">
+
+          <div style="text-align:center; color:#1E3A8A; padding:20px;">
+
+            <div style="font-size:45px;">🏅</div>
+
+            <h3 style="color:#1E3A8A;">
+              MEDICAL DEVICE
+            </h3>
+
+            <p style="color:#334155;">
+              Verification & Validation
+            </p>
+
+          </div>
+
+        </div>
+
         <h3>Verification and Validation of Medical Devices</h3>
 
         <p>
-          Completed a course focused on the verification and
-          validation concepts used in medical device development.
+          Completed a course focused on verification
+          and validation concepts in medical device
+          development and biomedical engineering.
         </p>
 
-        <p>
-          <strong>Area:</strong> Biomedical Engineering and
-          Medical Device Technology
-        </p>
+        <a
+          href="documents/medical-device-certificate.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="certificate-button">
+          View Certificate
+        </a>
+
       </div>
+
+
+      <!-- CERTIFICATE 5 -->
+
+      <div class="certificate-card">
+
+        <p class="certificate-number">CERTIFICATE 05</p>
+
+        <img
+          src="images/certificate-icb-2026.webp"
+          alt="International Conference on Bioengineering 2026 certificate">
+
+        <h3>International Conference on Bioengineering – 2026</h3>
+
+        <p>
+          Presented an oral presentation at the
+          International Conference on Bioengineering,
+          organized by the School of Bioengineering,
+          SRM Institute of Science and Technology.
+          March 11–13, 2026.
+        </p>
+
+        <a
+          href="images/certificate-icb-2026.webp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="certificate-button">
+          View Certificate
+        </a>
+
+      </div>
+
 
     </div>
 
@@ -70,10 +352,17 @@
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
-  <p>© <span id="year">2026</span> Deva Ganesh V.R. | Personal Portfolio</p>
+
+  <p>
+    © <span id="year">2026</span>
+    Deva Ganesh V.R. | Personal Portfolio
+  </p>
+
 </footer>
 
 </body>
 </html>
-
